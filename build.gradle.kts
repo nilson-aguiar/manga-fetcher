@@ -1,7 +1,7 @@
 plugins {
-    kotlin("jvm") version "2.4.21"
-    kotlin("kapt") version "2.4.21"
-    id("org.jetbrains.kotlin.plugin.serialization") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
+    kotlin("kapt") version "2.5.0"
+    id("org.jetbrains.kotlin.plugin.serialization") version "2.5.0"
     application
     jacoco
 }
@@ -31,14 +31,14 @@ dependencies {
     implementation("info.picocli:picocli:4.7.7")
     kapt("info.picocli:picocli-codegen:4.7.7")
     implementation("com.squareup.okhttp3:okhttp:5.5.1")
-    implementation("com.microsoft.playwright:playwright:1.65.1")
+    implementation("com.microsoft.playwright:playwright:1.66.1")
     implementation("org.jsoup:jsoup:1.24.1")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     implementation("org.jetbrains.kotlin:kotlin-reflect")
-    implementation("org.xerial:sqlite-jdbc:3.54.1.0")
+    implementation("org.xerial:sqlite-jdbc:3.55.0.0")
     implementation("org.slf4j:slf4j-simple:2.0.20")
-    implementation("net.sf.sevenzipjbinding:sevenzipjbinding:26.06-2.3")
-    implementation("net.sf.sevenzipjbinding:sevenzipjbinding-all-platforms:26.06-2.3")
+    implementation("net.sf.sevenzipjbinding:sevenzipjbinding:26.06-2.4")
+    implementation("net.sf.sevenzipjbinding:sevenzipjbinding-all-platforms:26.06-2.4")
 
     testImplementation("com.squareup.okhttp3:mockwebserver:5.5.1")
     testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
